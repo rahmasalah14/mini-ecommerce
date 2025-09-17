@@ -1,0 +1,23 @@
+.inner:hover
+{
+    box-shadow: 0 0 2px 2px #4FA74F;
+    
+}
+.inner
+{
+    box-sizing: border-box;
+    transition: box-shadow 0.5s ease;
+    cursor: pointer;
+}
+
+.inner button
+{
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.5s;
+}
+.inner:hover button
+{
+    opacity: 1;
+    transform: translateY(0);
+}

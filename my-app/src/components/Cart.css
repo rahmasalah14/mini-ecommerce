@@ -1,0 +1,35 @@
+.myCart
+{
+    background-color: #F8F9FA;
+}
+span{
+    color: #4FA74F;
+}
+.checkout
+{
+    width: 40%;
+}
+
+.myCart
+{
+    font-weight: 700;
+}
+.myCart p
+{
+    font-weight: 500;
+    font-size: 20px;
+}
+.myCart button
+{
+    font-weight: 400;
+    font-size: 20px;
+}
+.myCart .clearCart
+{
+    color: black;
+    width: 15% !important;
+}
+.btnCustom
+{
+    width: 15%;
+}
